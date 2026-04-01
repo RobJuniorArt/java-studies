@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "AULA003.Main",
+      "projectName": "Java_72da403b"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "AULA002.Main",
+      "projectName": "Java_72da403b"
+    },
+    {
+      "type": "java",
+      "name": "Launch AULA002.Main",
+      "request": "launch",
+      "mainClass": "AULA002.Main",
+      "projectName": "Java"
+    }
+  ]
+}
